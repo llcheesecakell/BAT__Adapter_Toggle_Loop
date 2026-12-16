@@ -23,6 +23,10 @@ A small Windows script that turns a network adapter off and on again in a loop, 
 
 Turning a network adapter off and on changes a system-wide setting, so Windows only allows an administrator to do it. That is why you have to run the script as administrator.
 
+## Security
+
+Scanned on VirusTotal: 0 out of 61 security vendors flagged this file as malicious. [View the report](https://www.virustotal.com/gui/file/baef4dec83ca374cd7f548ed81c76e08636bc3473ec28edbcffa22354153e7e9).
+
 ## Licence
 
 Proprietary use-only licence. See [LICENSE](LICENSE).
