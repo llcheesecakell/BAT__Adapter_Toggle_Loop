@@ -9,7 +9,7 @@ A small Windows script that turns a network adapter off and on again in a loop, 
 - You choose how long it stays OFF and how long it stays ON, like `5m` or `2h` (up to `27h`).
 - It keeps looping until you close it.
 
-![demo](demo.gif)
+![demo](gif.gif)
 
 ## How to use
 
